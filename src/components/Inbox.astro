@@ -1,0 +1,34 @@
+---
+import { withBase } from '../lib/paths.js';
+const { posts, selected } = Astro.props;
+---
+
+<aside class="inbox">
+  <div class="inbox-title">
+    <span>THE LETTERBOX</span>
+    <span>{posts.length} letters</span>
+  </div>
+  <nav aria-label="Letter archive">
+    {posts.map((p) => (
+      <a
+        href={withBase('/letters/' + p.slug + '/')}
+        aria-current={p.slug === selected ? 'page' : undefined}
+      >
+        <span class="issue">
+          Letter {p.metadata.issue} · {p.metadata.topic}
+        </span>
+        <strong>{p.title}</strong>
+        <span class="letter-sender">From {p.metadata.sender}</span>
+      </a>
+    ))}
+  </nav>
+  <div class="inbox-note">
+    <p>A small correspondence about the everyday.</p>
+    <p>
+      No algorithms. No urgency.
+      <br />
+      Just a letter, now and then.
+    </p>
+    <span>Fictional author & original sample letters.</span>
+  </div>
+</aside>

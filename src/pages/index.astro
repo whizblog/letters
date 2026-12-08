@@ -1,0 +1,30 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Inbox from '../components/Inbox.astro';
+import Letter from '../components/Letter.astro';
+import { getPosts } from '../lib/content.js';
+const posts = (await getPosts()).sort(
+  (a, b) => b.metadata.issue - a.metadata.issue,
+);
+---
+
+<Layout>
+  <section class="letters-intro">
+    <span class="eyebrow">A CORRESPONDENCE BY ROWAN VALE</span>
+    <h1>Letters for the in-between.</h1>
+    <p>
+      For the quiet moment before the day begins. Or the little pause in the
+      middle of it.
+    </p>
+  </section>
+  <section class="correspondence" id="collection">
+    <Inbox posts={posts} selected={posts[0]?.slug} />
+    <div>
+      {posts[0] ? (
+        <Letter post={posts[0]} heading="h2" />
+      ) : (
+        <p class="empty">The first letter is on its way.</p>
+      )}
+    </div>
+  </section>
+</Layout>

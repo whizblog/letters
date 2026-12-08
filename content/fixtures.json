@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "letters-ordinary-afternoon",
+    "title": "In praise of an ordinary afternoon",
+    "summary": "A letter about leaving room in the day to notice it.",
+    "content": "Dear friend,\n\nAt four this afternoon, the light reached the far side of the kitchen table. I stopped what I was doing and watched it move across the page.\n\nNothing remarkable happened. The kettle clicked. A bicycle went past. Somewhere downstairs, a door closed.\n\nI have been trying to make more space for these unrecorded parts of a day. The walk without a destination. The conversation that does not become a plan. The book left open because a sentence asks for another minute.\n\n> Perhaps an ordinary afternoon is something we get better at receiving.\n\nThis week, I am leaving one small corner of my calendar empty. I hope you find a little room of your own.\n\nWith care,\n\n**Rowan**",
+    "status": "published",
+    "post_type": "post",
+    "pinned": false,
+    "featured_image": "",
+    "date": "2026-11-28T09:00:00Z",
+    "tags": ["starter-letters"],
+    "metadata": {
+      "starter": "letters",
+      "kind": "letter",
+      "issue": 12,
+      "sender": "Rowan Vale",
+      "location": "By the kitchen window",
+      "topic": "Everyday life"
+    }
+  },
+  {
+    "slug": "letters-long-way-home",
+    "title": "The long way home",
+    "summary": "On choosing the street you have not walked before.",
+    "content": "Dear friend,\n\nI took a different street home yesterday. It added eleven minutes and gave me a shop with no sign, two excellent trees, and a conversation about the weather.\n\nThe efficient route has its uses. But sometimes I think a familiar journey is a question we have stopped asking.\n\nTry turning left where you usually turn right. Leave a few minutes for getting pleasantly lost.\n\nUntil next time,\n\n**Rowan**",
+    "status": "published",
+    "post_type": "post",
+    "pinned": false,
+    "featured_image": "",
+    "date": "2026-11-25T09:00:00Z",
+    "tags": ["starter-letters"],
+    "metadata": {
+      "starter": "letters",
+      "kind": "letter",
+      "issue": 11,
+      "sender": "Rowan Vale",
+      "location": "A corner café",
+      "topic": "Wandering"
+    }
+  },
+  {
+    "slug": "letters-things-we-keep",
+    "title": "The things we keep",
+    "summary": "A box of postcards and the geography of remembering.",
+    "content": "Dear friend,\n\nA box of old postcards fell from the top shelf this morning. Most said very little. Arrived safely. Wish you were here. The sea is colder than it looks.\n\nBut each kept something an image alone could not: the pressure of a pen, a crooked stamp, the decision to write at all.\n\nI put them back in the box. Some collections are useful because they refuse to be organised.\n\nWarmly,\n\n**Rowan**",
+    "status": "published",
+    "post_type": "post",
+    "pinned": false,
+    "featured_image": "",
+    "date": "2026-11-22T09:00:00Z",
+    "tags": ["starter-letters"],
+    "metadata": {
+      "starter": "letters",
+      "kind": "letter",
+      "issue": 10,
+      "sender": "Rowan Vale",
+      "location": "At the old desk",
+      "topic": "Objects"
+    }
+  },
+  {
+    "slug": "letters-begin-again",
+    "title": "Permission to begin again",
+    "summary": "A short note for the unfinished notebook.",
+    "content": "Dear friend,\n\nYou do not have to finish every notebook before opening a new one. You do not have to explain every change in direction.\n\nSometimes the first page is useful precisely because it has no history yet.\n\nHere is a small permission slip: begin again, if you need to.\n\nYours,\n\n**Rowan**",
+    "status": "published",
+    "post_type": "post",
+    "pinned": false,
+    "featured_image": "",
+    "date": "2026-11-19T09:00:00Z",
+    "tags": ["starter-letters"],
+    "metadata": {
+      "starter": "letters",
+      "kind": "letter",
+      "issue": 9,
+      "sender": "Rowan Vale",
+      "location": "Between chapters",
+      "topic": "Everyday life"
+    }
+  }
+]

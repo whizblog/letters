@@ -1,0 +1,39 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getPosts, formatDate, time, money } from '../../lib/content.js';
+import { withBase } from '../../lib/paths.js';
+import { renderMarkdown } from '../../../lib/markdown.mjs';
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({
+    params: { slug: post.slug },
+    props: { post, posts },
+  }));
+}
+const { post, posts } = Astro.props;
+import Inbox from '../../components/Inbox.astro';
+import Letter from '../../components/Letter.astro';
+const ordered = posts.sort((a, b) => b.metadata.issue - a.metadata.issue);
+const index = ordered.findIndex((p) => p.slug === post.slug);
+---
+
+<Layout title={post.title} description={post.summary}>
+  <section class="correspondence letter-reader" id="collection">
+    <Inbox posts={ordered} selected={post.slug} />
+    <div>
+      <Letter post={post} />
+      <nav class="reading-nav" aria-label="Letter navigation">
+        {ordered[index + 1] && (
+          <a href={withBase('/letters/' + ordered[index + 1].slug + '/')}>
+            Previous letter: {ordered[index + 1].title}
+          </a>
+        )}
+        {ordered[index - 1] && (
+          <a href={withBase('/letters/' + ordered[index - 1].slug + '/')}>
+            Next letter: {ordered[index - 1].title}
+          </a>
+        )}
+      </nav>
+    </div>
+  </section>
+</Layout>

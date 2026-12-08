@@ -1,0 +1,28 @@
+---
+import { formatDate } from '../lib/content.js';
+import { renderMarkdown } from '../../lib/markdown.mjs';
+const { post, heading = 'h1' } = Astro.props;
+const Heading = heading;
+---
+
+<article class="letter-paper">
+  <div class="letter-top">
+    <div>
+      <span class="eyebrow">LETTER {post.metadata.issue}</span>
+      <p>
+        {post.metadata.location}
+        <br />
+        <time datetime={post.date}>{formatDate(post.date)}</time>
+      </p>
+    </div>
+    <div class="postage" aria-hidden="true">
+      <span>P</span>
+      <small>POSTMARKED</small>
+    </div>
+  </div>
+  <Heading>{post.title}</Heading>
+  <div class="prose" set:html={renderMarkdown(post.content)} />
+  <div class="paper-end" aria-hidden="true">
+    — R.
+  </div>
+</article>
