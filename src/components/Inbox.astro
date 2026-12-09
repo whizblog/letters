@@ -11,6 +11,7 @@ const { posts, selected } = Astro.props;
   <nav aria-label="Letter archive">
     {posts.map((p) => (
       <a
+        data-letter-link={p.slug}
         href={withBase('/letters/' + p.slug + '/')}
         aria-current={p.slug === selected ? 'page' : undefined}
       >

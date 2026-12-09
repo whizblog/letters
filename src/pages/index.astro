@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { withBase } from '../lib/paths.js';
 import Inbox from '../components/Inbox.astro';
 import Letter from '../components/Letter.astro';
 import { getPosts } from '../lib/content.js';
@@ -9,22 +10,27 @@ const posts = (await getPosts()).sort(
 ---
 
 <Layout>
-  <section class="letters-intro">
-    <span class="eyebrow">A CORRESPONDENCE BY ROWAN VALE</span>
-    <h1>Letters for the in-between.</h1>
-    <p>
-      For the quiet moment before the day begins. Or the little pause in the
-      middle of it.
-    </p>
-  </section>
+  <div class="task-bar">
+    <h1>Rowan’s correspondence</h1>
+    <div class="task-tools">
+      <button id="letter-prev">Older letter</button>
+      <button id="letter-next">Newer letter</button>
+      <button id="letter-print">Print letter</button>
+    </div>
+  </div>
   <section class="correspondence" id="collection">
     <Inbox posts={posts} selected={posts[0]?.slug} />
     <div>
-      {posts[0] ? (
-        <Letter post={posts[0]} heading="h2" />
-      ) : (
-        <p class="empty">The first letter is on its way.</p>
-      )}
+      {posts.map((p) => (
+        <div data-letter={p.slug}>
+          <Letter post={p} heading="h2" />
+        </div>
+      ))}
     </div>
   </section>
+  <script
+    is:inline
+    type="module"
+    src={withBase('/workspace.js?v=task2')}
+  ></script>
 </Layout>
